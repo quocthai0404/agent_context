@@ -1,0 +1,36 @@
+---
+title: "Important Constraints"
+last_updated: "2026-04-06"
+tags: ["context", "constraints"]
+status: "template"
+owner: "[INSERT_OWNER_OR_TEAM]"
+---
+
+# Important Constraints
+
+## Product Constraints
+
+- `[DESCRIBE_PRODUCT_CONSTRAINT]`
+- `[DESCRIBE_PRODUCT_CONSTRAINT]`
+
+## Technical Constraints
+
+- `[DESCRIBE_TECHNICAL_CONSTRAINT]`
+- `[DESCRIBE_TECHNICAL_CONSTRAINT]`
+- `[DESCRIBE_TECHNICAL_CONSTRAINT]`
+
+## Process Constraints
+
+- `[DESCRIBE_PROCESS_CONSTRAINT]`
+- `[DESCRIBE_PROCESS_CONSTRAINT]`
+
+## Operational Constraints
+
+- `[DESCRIBE_OPERATIONAL_CONSTRAINT]`
+- `[DESCRIBE_OPERATIONAL_CONSTRAINT]`
+
+## Constraint Impact
+
+- `[DESCRIBE_HOW_THESE_CONSTRAINTS_AFFECT_IMPLEMENTATION]`
+- `[DESCRIBE_HOW_THESE_CONSTRAINTS_AFFECT_IMPLEMENTATION]`
+

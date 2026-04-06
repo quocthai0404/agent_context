@@ -1,0 +1,35 @@
+---
+title: "[INSERT_SNIPPET_TITLE]"
+last_updated: "2026-04-06"
+tags: ["knowledge-base", "snippets"]
+status: "template"
+owner: "[INSERT_OWNER_OR_TEAM]"
+---
+
+# [INSERT_SNIPPET_TITLE]
+
+## Purpose
+
+[DESCRIBE_WHAT_THIS_SNIPPET_IS_FOR]
+
+## Usage Notes
+
+- `[DESCRIBE_WHEN_TO_USE_THIS_SNIPPET]`
+- `[DESCRIBE_LIMITATIONS_OR_EXPECTATIONS]`
+
+## Snippet
+
+```text
+[INSERT_SNIPPET_CONTENT_HERE]
+```
+
+## Validation
+
+- `[DESCRIBE_HOW_TO_CONFIRM_THE_SNIPPET_WORKS]`
+- `[DESCRIBE_HOW_TO_CONFIRM_THE_SNIPPET_WORKS]`
+
+## Related Context
+
+- `[INSERT_RELATED_FILE_OR_TOPIC]`
+- `[INSERT_RELATED_FILE_OR_TOPIC]`
+

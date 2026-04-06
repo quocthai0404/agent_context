@@ -1,0 +1,37 @@
+---
+title: "Rollback Plan"
+last_updated: "2026-04-06"
+tags: ["deployment", "rollback"]
+status: "template"
+owner: "[INSERT_OWNER_OR_TEAM]"
+---
+
+# Rollback Plan
+
+## Rollback Triggers
+
+- `[DESCRIBE_CONDITION_THAT_REQUIRES_ROLLBACK]`
+- `[DESCRIBE_CONDITION_THAT_REQUIRES_ROLLBACK]`
+
+## Rollback Steps
+
+1. `[DESCRIBE_ROLLBACK_STEP]`
+2. `[DESCRIBE_ROLLBACK_STEP]`
+3. `[DESCRIBE_ROLLBACK_STEP]`
+
+## Validation After Rollback
+
+- `[DESCRIBE_POST_ROLLBACK_CHECK]`
+- `[DESCRIBE_POST_ROLLBACK_CHECK]`
+- `[DESCRIBE_POST_ROLLBACK_CHECK]`
+
+## Communication Notes
+
+- `[DESCRIBE_WHO_MUST_BE_INFORMED]`
+- `[DESCRIBE_WHAT_MUST_BE_COMMUNICATED]`
+
+## Follow-Up Actions
+
+- `[DESCRIBE_REQUIRED_POSTMORTEM_OR_REVIEW_ACTION]`
+- `[DESCRIBE_REQUIRED_POSTMORTEM_OR_REVIEW_ACTION]`
+
